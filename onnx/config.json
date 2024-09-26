@@ -1,6 +1,7 @@
 {
     "original_model_name": "knowledgator/gliclass-small-v1.0",
     "architecture_type": "uni-encoder",
+    "prompt_first": false,
     "original_logits": [
         [
             10.174030303955078,
