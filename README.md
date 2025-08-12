@@ -93,3 +93,16 @@ Here you can see how the performance of the model grows providing more examples:
 | gliclass-small-v1.0         | 8            | 0.3042 | 0.5683  | 0.6332  | 0.7072  | 0.759   | 0.4509       | 0.4434  | 0.5523142857|
 | gliclass-base-v1.0          | 8            | 0.3387 | 0.7361  | 0.7059  | 0.7456  | 0.7896  | 0.4323       | 0.4802  | 0.6040571429|
 | gliclass-large-v1.0         | 8            | 0.4365 | 0.9018  | 0.77    | 0.8533  | 0.8509  | 0.5061       | 0.4935  | 0.6874428571|
+
+## Citation
+```bibtex
+@misc{stepanov2025gliclassgeneralistlightweightmodel,
+      title={GLiClass: Generalist Lightweight Model for Sequence Classification Tasks}, 
+      author={Ihor Stepanov and Mykhailo Shtopko and Dmytro Vodianytskyi and Oleksandr Lukashov and Alexander Yavorskyi and Mykyta Yaroshenko},
+      year={2025},
+      eprint={2508.07662},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2508.07662}, 
+}
+```
